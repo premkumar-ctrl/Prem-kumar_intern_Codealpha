@@ -1,5 +1,5 @@
 import random
-words = ["python", "computer", "program", "keyboard", "internet"]
+words = ["python", "code alpha",  "internet"]
 secret_word = random.choice(words)
 
 guessed_letters = []
@@ -13,7 +13,6 @@ print("Guess the hidden word one letter at a time.")
 print("You can make 6 incorrect guesses.\n")
 
 while wrong_guesses < max_wrong_guesses:
-    # Display guessed letters and blanks
     displayed_word = ""
 
     for letter in secret_word:
@@ -30,7 +29,6 @@ while wrong_guesses < max_wrong_guesses:
 
     guess = input("Enter one letter: ").lower().strip()
 
-    # Check that the input is exactly one alphabet letter
     if len(guess) != 1 or not guess.isalpha():
         print("Please enter only one alphabet letter.\n")
         continue
@@ -47,9 +45,9 @@ while wrong_guesses < max_wrong_guesses:
         wrong_guesses += 1
         print("Wrong guess!\n")
 
-# Final result
 if wrong_guesses == max_wrong_guesses:
-    print("Sorry! You have used all your chances.")
+    print("Sorry! You have used all your chances.
+better luck next time.")
     print("The correct word was:", secret_word)
 else:
     print("Congratulations! You guessed the word:", secret_word)
